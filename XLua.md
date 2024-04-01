@@ -1,0 +1,1 @@
+1. XLua的LuaFunction.Call  会有GC产生，宜换成.Action或者.Func无GC的用法
